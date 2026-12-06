@@ -1,0 +1,20 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "eg_core"
+version = "0.1.0"
+description = "Hybrid Rust/Python engine for Erdős–Gyárfás conjecture search in cubic graphs"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "networkx>=3.0"]
+verify = ["networkx>=3.0"]
+
+[tool.maturin]
+manifest-path = "crates/eg_core/Cargo.toml"
+features = ["extension-module"]
+module-name = "eg_core"
+profile = "release"
