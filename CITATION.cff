@@ -16,8 +16,8 @@ abstract: >-
   certificates for investigating the Erdős–Gyárfás conjecture across orders
   n in [50, 200]. Documents a 10-phase experimental campaign including the
   blind rediscovery of 11 Exoo H_7 gadgets at n = 82, the pentagonal Y-Delta
-  truncation phase transition at n_0 = 46 -> n = 138, and the Triangles vs.
-  Expansion structural pincer.
+  truncation empirical feasibility threshold at n_0 = 46 -> n = 138, and the
+  Triangles vs. Expansion empirical trade-off.
 keywords:
   - combinatorics
   - graph theory
