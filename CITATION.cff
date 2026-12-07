@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Erdős–Gyárfás Cubic Graph Search Engine (eg_core)"
+message: "If you use this search engine, experimental results, or certified graphs in your research, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+url: "https://github.com/takashi-san11/erdos-gyarfas-hunter"
+repository-code: "https://github.com/takashi-san11/erdos-gyarfas-hunter"
+authors:
+  - name: "takashi-san11"
+    website: "https://github.com/takashi-san11"
+abstract: >-
+  High-performance hybrid Rust (PyO3/maturin) and Python combinatorial search
+  engine and independently verified {C_4, C_8, C_16}-free cubic graph
+  certificates for investigating the Erdős–Gyárfás conjecture across orders
+  n in [50, 200]. Documents a 10-phase experimental campaign including the
+  blind rediscovery of 11 Exoo H_7 gadgets at n = 82, the pentagonal Y-Delta
+  truncation phase transition at n_0 = 46 -> n = 138, and the Triangles vs.
+  Expansion structural pincer.
+keywords:
+  - combinatorics
+  - graph theory
+  - Erdős–Gyárfás conjecture
+  - cubic graphs
+  - experimental mathematics
+  - power-of-two cycles
+  - rust
